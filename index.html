@@ -138,16 +138,28 @@
   footer{text-align:center;margin-top:44px;font-size:13px;color:#9a9088;line-height:1.7}
   .heart{color:var(--accent)}
 
+  .print-only{display:none}
+
   @media print{
-    body{background:#fff}
+    body{background:#fff;font-size:12.5pt}
+    .page{padding:0;max-width:none}
+    header{margin-bottom:20px}
+    h1{font-size:30pt;margin-bottom:8px}
+    .lede{font-size:11pt}
+    .kicker{margin-bottom:10px}
+    .rule{margin-top:14px}
     .rail,.panel{display:none}
     .layout{grid-template-columns:1fr}
-    .why{box-shadow:none;break-inside:avoid}
+    .why{box-shadow:none;break-inside:avoid;margin-top:20px;padding:20px 24px}
     .print-only{display:block}
-    .pblock{break-inside:avoid;page-break-inside:avoid;margin-bottom:26px;padding-bottom:22px;border-bottom:1px solid #e6ded3}
+    .pblock{break-inside:avoid;page-break-inside:avoid;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #e6ded3}
     .pblock:last-child{border-bottom:0}
+    .pblock .specs .spec{padding:8px 11px}
+    .pblock .specs dt{font-size:8.5pt}
+    .pblock .specs dd{font-size:11.5pt}
+    .pblock .specs dd span{font-size:9.5pt;margin-top:0}
+    footer{margin-top:16px;font-size:9.5pt}
   }
-  .print-only{display:none}
 </style>
 </head>
 <body>
@@ -229,7 +241,7 @@
       </li>
       <li>
         <span class="n">2</span>
-        <p><b>Buying the parts separately costs more.</b> The same components priced out individually came to <b>$3,784</b> — before Windows. Option&nbsp;1 at <b>$3,047.60</b> is roughly <b>$735 cheaper</b> and arrives assembled and covered.</p>
+        <p><b>Buying the parts separately costs more.</b> The same components priced out individually came to <b>$3,784</b> — before Windows. Option&nbsp;1 at <b>$3,047.60</b> is roughly <b>$736 cheaper</b> and arrives assembled and covered.</p>
       </li>
       <li>
         <span class="n">3</span>
