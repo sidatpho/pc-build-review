@@ -154,10 +154,13 @@
     .print-only{display:block}
     .pblock{break-inside:avoid;page-break-inside:avoid;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #e6ded3}
     .pblock:last-child{border-bottom:0}
-    .pblock .specs .spec{padding:8px 11px}
-    .pblock .specs dt{font-size:8.5pt}
-    .pblock .specs dd{font-size:11.5pt}
-    .pblock .specs dd span{font-size:9.5pt;margin-top:0}
+    .pblock .specs{grid-template-columns:1fr}
+    .pblock .specs .spec{display:flex;align-items:baseline;gap:10px;padding:5px 11px}
+    .pblock .specs dt{width:104pt;flex:none;margin:0}
+    .pblock .specs dd{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 7px;font-size:11pt}
+    .pblock .specs dd span{display:inline;font-size:9pt;margin:0}
+    .pblock h3{font-size:20px;margin-bottom:2px}
+    .pblock p{margin-bottom:7px}
     footer{margin-top:16px;font-size:9.5pt}
   }
 </style>
