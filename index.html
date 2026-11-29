@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three build candidates — $3.0k–$3.7k — for review</title>
+<style>
+  :root{
+    --ink:#14161a; --muted:#5d6570; --line:#e2e5ea; --bg:#ffffff;
+    --accent:#1f5eff; --good:#0a7a45; --warn:#9a5b00; --panel:#f7f8fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 28px 80px}
+  h1{font-size:31px;line-height:1.18;margin:0 0 10px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:44px 0 12px;letter-spacing:-.01em;padding-bottom:7px;border-bottom:1px solid var(--line)}
+  h3{font-size:15px;margin:26px 0 8px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  p{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:26px}
+  table{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:14.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--panel);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .pick td{background:#f2f7ff}
+  .tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;
+    text-transform:uppercase;padding:3px 7px;border-radius:4px;margin-left:6px;vertical-align:2px}
+  .t-best{background:#e6f4ec;color:var(--good)}
+  .t-max{background:#eef1f5;color:#3a4250}
+  .t-val{background:#fff3e0;color:var(--warn)}
+  .card{border:1px solid var(--line);border-radius:9px;padding:18px 20px;margin:14px 0;background:#fff}
+  .card h4{margin:0 0 4px;font-size:17px;letter-spacing:-.01em}
+  .card .price{font-size:22px;font-weight:650;letter-spacing:-.02em;float:right;font-variant-numeric:tabular-nums}
+  .card .price small{display:block;font-size:11.5px;font-weight:500;color:var(--muted);text-align:right;letter-spacing:0}
+  .spec{font-size:14px;color:#33383f;margin:10px 0 0;line-height:1.7}
+  .spec b{color:var(--ink)}
+  .note{font-size:14px;color:var(--muted);margin-top:10px}
+  ul,ol{margin:8px 0 14px;padding-left:22px}
+  li{margin:5px 0}
+  .q{border-left:3px solid var(--accent);background:var(--panel);padding:14px 18px;border-radius:0 8px 8px 0;margin:16px 0}
+  .q ol{margin:6px 0 0}
+  code{background:#eef1f5;padding:1.5px 5px;border-radius:4px;font-size:13px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  footer{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  @media print{body{font-size:12pt}.wrap{padding:0}h2{page-break-after:avoid}.card{page-break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Three build candidates — $3,047 to $3,700</h1>
+<p class="sub">Gaming + Blender + game dev + parallel agents. Pre-tax. Tower only. Please sanity-check before I buy.</p>
+
+<h2>What it has to do</h2>
+<ul>
+  <li><b>Gaming</b> at 1440p / 144Hz (may move to 4K later)</li>
+  <li><b>Blender</b> renders, plus game development (likely Unreal 5)</li>
+  <li><b>Parallel agents</b> — several coding agents running at once, plus Docker containers/services</li>
+  <li>Ideally: game open + a Minecraft server + Blender + browser, all at the same time</li>
+</ul>
+
+<h3>Hard requirements</h3>
+<table>
+  <tr><th>Requirement</th><th>Why</th></tr>
+  <tr><td><b>16 GB VRAM minimum</b></td><td>Non-negotiable floor. Rules out the RTX 5070 (12 GB).</td></tr>
+  <tr><td><b>NVIDIA only</b></td><td>CUDA/OptiX for Blender, best local-model support. No AMD.</td></tr>
+  <tr><td><b>64 GB RAM</b></td><td>Firm. Single matched 2×32 GB kit — never 4 sticks at DDR5-6000 on AM5.</td></tr>
+  <tr><td><b>Budget</b></td><td>$3,000–$4,000 approved. Target $3,500. Tax excluded from the math.</td></tr>
+</table>
+
+<h2>The three builds</h2>
+
+<table>
+  <tr>
+    <th>&nbsp;</th>
+    <th>#2 — Value<span class="tag t-val">cheapest 64GB</span></th>
+    <th>#4 — Storage<span class="tag t-best">my pick</span></th>
+    <th>#5 — Max<span class="tag t-max">strongest GPU</span></th>
+  </tr>
+  <tr><td><b>CPU</b></td><td>Core Ultra 7 <b>270K Plus</b> — 24 cores (8P+16E)</td><td>Core Ultra 7 <b>270K Plus</b> — 24 cores (8P+16E)</td><td>Ryzen 7 <b>9850X3D</b> — 8 cores, 3D V-Cache</td></tr>
+  <tr><td><b>GPU</b></td><td>RTX <b>5070 Ti</b> 16 GB GDDR7</td><td>RTX <b>5070 Ti</b> 16 GB GDDR7</td><td>RTX <b>5080</b> 16 GB GDDR7</td></tr>
+  <tr><td><b>RAM</b></td><td><b>64 GB</b> DDR5-6000 (2×32)</td><td><b>64 GB</b> DDR5-6000 (2×32)</td><td><b>64 GB</b> DDR5-6000 (2×32)</td></tr>
+  <tr><td><b>SSD</b></td><td>2 TB NVMe</td><td><b>4 TB</b> NVMe (Kingston SNV3S Gen4)</td><td>2 TB NVMe</td></tr>
+  <tr><td><b>PSU</b></td><td>Be Quiet! Pure Power 13 M <b>1000 W</b> Gold</td><td>Be Quiet! Pure Power 13 M <b>1000 W</b> Gold</td><td>850 W</td></tr>
+  <tr><td><b>Cooling</b></td><td>Air/AIO as configured</td><td>Air/AIO as configured</td><td>360 mm AIO</td></tr>
+  <tr><td><b>Motherboard</b></td><td>Gigabyte Z890 UD WIFI7</td><td>Gigabyte Z890 UD WIFI7</td><td>ASRock X870 Pro-A WiFi</td></tr>
+  <tr><td><b>Where</b></td><td>Ships free (~Dec 10)</td><td>Ships free (~Dec 10)</td><td>Micro Center pickup only — Tustin or Santa Clara (21–25 in stock)</td></tr>
+  <tr class="pick"><td><b>Price</b></td><td><b>$3,047.60</b></td><td><b>$3,439.95</b></td><td><b>$3,699.99</b></td></tr>
+  <tr><td>vs $3,500 target</td><td class="num">−$452</td><td class="num">−$60</td><td class="num">+$200</td></tr>
+</table>
+
+<div class="card">
+  <span class="price">$3,047.60<small>$3,208 before 5% code</small></span>
+  <h4>#2 — CyberPower Cyber Weekend Special 2026 <span class="tag t-val">cheapest 64GB</span></h4>
+  <p class="spec"><b>270K Plus · RTX 5070 Ti 16GB · 64GB DDR5-6000 · 2TB · 1000W</b></p>
+  <p class="note">Built on CyberPower's configurator. Coupon <code>CYBERMONDAY</code> takes 5% off orders over $999. Free ground shipping.</p>
+  <p class="note"><b>Weak points:</b> GPU board vendor not named, RAM timings not published, entry-level SSD. Custom build, so a ~2 week lead time.</p>
+</div>
+
+<div class="card">
+  <span class="price">$3,439.95<small>$3,621 before 5% code</small></span>
+  <h4>#4 — Same, with 4TB <span class="tag t-best">my pick</span></h4>
+  <p class="spec"><b>270K Plus · RTX 5070 Ti 16GB · 64GB DDR5-6000 · <u>4TB</u> · 1000W</b></p>
+  <p class="note">Identical to #2 except the drive, which matters: there's ~718 GB of existing personal archive (video, phone dumps, Minecraft worlds, backups) plus a dozen AAA games. 2TB gets tight fast.</p>
+  <p class="note"><b>Same weak points as #2.</b> Costs $392 over #2 and buys no extra frames.</p>
+</div>
+
+<div class="card">
+  <span class="price">$3,699.99<small>before tax, pickup only</small></span>
+  <h4>#5 — PowerSpec G762 <span class="tag t-max">strongest GPU</span></h4>
+  <p class="spec"><b>Ryzen 7 9850X3D · RTX 5080 16GB · 64GB DDR5-6000 · 2TB · 850W · 360mm AIO</b></p>
+  <p class="note">The only verified in-stock 5080 + 64GB that can actually be bought right now. In stock at Tustin (25+) and Santa Clara (21+). No shipping — pickup only.</p>
+  <p class="note"><b>Weak points:</b> one owner report of memory instability at factory DDR5-6000 (test inside the 15-day return window); only 2.5" drive bays, so a 3.5" HDD won't fit without an adapter; no Black Friday badge — that $300 cut is a standing price, no deadline.</p>
+</div>
+
+<h2>Measured performance</h2>
+<p class="sub" style="margin-bottom:6px">Cyberpunk 2077, Ultra, no ray tracing. KitGuru, March 2025, Ryzen 7 9800X3D testbed — <b>not</b> these exact machines.</p>
+
+<table>
+  <tr><th>Card</th><th class="num">VRAM</th><th class="num">1440p avg</th><th class="num">4K avg</th><th class="num">Blender Classroom</th></tr>
+  <tr><td>RTX 5070</td><td class="num">12 GB</td><td class="num">95.0</td><td class="num">44.8</td><td class="num">—</td></tr>
+  <tr class="pick"><td><b>RTX 5070 Ti</b> <span style="color:var(--muted);font-size:13px">(#2, #4)</span></td><td class="num"><b>16 GB</b></td><td class="num"><b>112.0</b></td><td class="num"><b>53.5</b></td><td class="num"><b>144 s</b></td></tr>
+  <tr class="pick"><td><b>RTX 5080</b> <span style="color:var(--muted);font-size:13px">(#5)</span></td><td class="num"><b>16 GB</b></td><td class="num"><b>131.0</b></td><td class="num"><b>64.9</b></td><td class="num"><b>126 s</b></td></tr>
+  <tr><td>RTX 4090 <span style="color:var(--muted);font-size:13px">reference only</span></td><td class="num">24 GB</td><td class="num">152.6</td><td class="num">70.8</td><td class="num">—</td></tr>
+</table>
+
+<h3>The actual trade</h3>
+<table>
+  <tr><th>Step</th><th class="num">1440p</th><th class="num">4K</th><th class="num">Blender</th></tr>
+  <tr><td>5070 → 5070 Ti</td><td class="num">+17.9%</td><td class="num">+19.4%</td><td class="num">—</td></tr>
+  <tr><td><b>5070 Ti → 5080</b></td><td class="num"><b>+17.0%</b></td><td class="num"><b>+21.3%</b></td><td class="num"><b>+12.5%</b> less time</td></tr>
+  <tr><td>5080 → 4090</td><td class="num">+16.5%</td><td class="num">+9.1%</td><td class="num">—</td></tr>
+</table>
+
+<p><b>Reading it:</b> 5070 Ti → 5080 is ~17% at 1440p and ~21% at 4K. Both are 16 GB, so it's <b>speed only — no extra VRAM, no bigger local models</b>. At 4K the jump is 53.5 → 64.9 fps, i.e. the difference between sitting just under 60 and clearing it. At 1440p/144Hz both are comfortable.</p>
+
+<h2>Why #4 and not #5</h2>
+<p>The 16 GB floor is met by both the 5070 Ti and the 5080, so above that line it's purely a frames decision. 17% for ~$650 is a <b>want</b>, not a need — whereas 4 TB addresses a <b>real, measurable constraint</b> (718 GB of archive + modern game sizes). #4 spends the marginal dollar on the need.</p>
+
+<div class="q">
+  <h3 style="margin:0 0 6px">For whoever is reviewing — the questions I actually need answered</h3>
+  <ol>
+    <li><b>CPU/platform:</b> Ultra 7 270K Plus (24 cores, Z890, LGA1851) vs Ryzen 7 9850X3D (8 cores, X870, AM5). For a Blender + Unreal + multi-agent workload, is the 24-core Intel the right call over the X3D?</li>
+    <li><b>Power supply:</b> is a 1000 W Gold enough headroom for a 5080-class card later, and is Be Quiet! Pure Power 13 M a sound unit — or should I insist on a named model?</li>
+    <li><b>CyberPower as a builder:</b> any known reliability or support problems? The GPU vendor and RAM timings are unnamed — is that a dealbreaker?</li>
+    <li><b>Memory stability:</b> one PowerSpec G762 owner reports random resets at factory DDR5-6000 EXPO, stable only at 4800/5200. Is that a known AM5/2-DIMM issue or a bad unit?</li>
+    <li><b>Bottleneck:</b> 270K Plus + 5070 Ti, and 9850X3D + 5080 — any real imbalance at 1440p? Published PC-Builds results show 0.0% for both, but I'd like a second opinion.</li>
+    <li><b>Anything obviously better in the $3,000–$3,700 band</b> that's in stock and shippable to Los Angeles?</li>
+  </ol>
+</div>
+
+<h2>What's already been ruled out</h2>
+<ul>
+  <li><b>RTX 5070 (12 GB)</b> — fails the VRAM floor.</li>
+  <li><b>AMD RX 9070 XT</b> — great value, but NVIDIA-only by preference (CUDA/OptiX).</li>
+  <li><b>RTX 5090</b> — no legitimate complete system under $4,000; standalone card alone is ~$6,500.</li>
+  <li><b>Used RTX 4090</b> (24 GB) — the only card with more VRAM under budget, but used 4090 pricing was $2,921–$3,649, which doesn't leave room for the rest of a machine. Worth re-checking at purchase time.</li>
+  <li><b>PowerSpec G486</b> ($3,199.99, 14900KF + 5080 + 64GB) — cheapest 5080+64GB found, but in stock only in Tennessee and Ohio, no shipping.</li>
+  <li><b>Corsair Vengeance A8200 / i8300 refurbs</b> — $3,599.99 and $3,699.99, both out of stock.</li>
+  <li><b>Best Buy Alienware "Upgraded" SKUs</b> — third-party sellers swapping RAM; the $3,299 64GB listing is now discontinued.</li>
+  <li><b>DIY, all-new parts</b> — came out <i>more</i> expensive than the prebuilts ($3,784+ for a comparable basket).</li>
+</ul>
+
+<footer>
+  <p><b>Links</b><br>
+  #2 / #4 — <a href="https://www.cyberpowerpc.com/system/Cyber-Weekend-Special-2026">cyberpowerpc.com/system/Cyber-Weekend-Special-2026</a> (configure: 270K Plus → RTX 5070 Ti 16GB → 64GB 2×32 DDR5-6000 → Be Quiet Pure Power 13 M 1000W → 2TB or 4TB → code <code>CYBERMONDAY</code>)<br>
+  #5 — <a href="https://www.microcenter.com/product/706050/powerspec-g762-gaming-pc?storeid=101">microcenter.com/product/706050/powerspec-g762-gaming-pc</a></p>
+  <p>Prices verified 29 November 2026. Pre-tax; tax excluded from the budget by request. GPU benchmark data: KitGuru (Cyberpunk 2077, March 2025). Blender data: Puget Systems Classroom scene. Neither is a benchmark of these exact machines — expect small differences from CPU, RAM tuning and cooling.</p>
+</footer>
+
+</div>
+</body>
+</html>
