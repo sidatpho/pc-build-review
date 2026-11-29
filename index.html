@@ -139,9 +139,15 @@
   .heart{color:var(--accent)}
 
   @media print{
-    body{background:#fff}.rail{display:none}.layout{grid-template-columns:1fr}
-    .panel,.why{box-shadow:none;break-inside:avoid}
+    body{background:#fff}
+    .rail,.panel{display:none}
+    .layout{grid-template-columns:1fr}
+    .why{box-shadow:none;break-inside:avoid}
+    .print-only{display:block}
+    .pblock{break-inside:avoid;page-break-inside:avoid;margin-bottom:26px;padding-bottom:22px;border-bottom:1px solid #e6ded3}
+    .pblock:last-child{border-bottom:0}
   }
+  .print-only{display:none}
 </style>
 </head>
 <body>
@@ -211,9 +217,11 @@
 
   </div>
 
+  <!-- print-only: all three, stacked -->
+  <div class="print-only" id="print-all"></div>
+
   <!-- WHY THESE THREE -->
-  <section class="why">
-    <h3>Why these three?</h3>
+  <section class="why">    <h3>Why these three?</h3>
     <ul>
       <li>
         <span class="n">1</span>
@@ -333,6 +341,21 @@
   opts.forEach(function(o){
     o.addEventListener('click', function(){ render(parseInt(o.dataset.i,10)); });
   });
+
+  /* print-only: every option, stacked */
+  document.getElementById('print-all').innerHTML = BUILDS.map(function(b, n){
+    var specs = b.specs.map(function(s){
+      return '<div class="spec"><dt>'+s[0]+'</dt><dd>'+s[1]+'<span>'+s[2]+'</span></dd></div>';
+    }).join('');
+    return '<div class="pblock">'
+      + '<h2 style="margin:0 0 4px;font-size:11.5px;letter-spacing:.14em;color:#b8562f">'+b.tag+'</h2>'
+      + '<h3 style="font-family:ui-serif,Georgia,serif;font-size:24px;margin:0 0 4px;letter-spacing:-.02em">'+b.title+'</h3>'
+      + '<p style="margin:0 0 10px;color:#6f665d;font-size:14.5px">'+b.sub+'</p>'
+      + '<p style="margin:0 0 12px;font-size:14px"><s style="color:#6f665d">'+b.was+'</s> &nbsp;<b style="font-size:21px">'+b.now+'</b> <span style="color:#6f665d;font-size:13px">before tax</span> &nbsp;&middot;&nbsp; <b style="color:#1f7a4d">'+b.save+'</b></p>'
+      + '<dl class="specs" style="margin-bottom:10px">'+specs+'</dl>'
+      + '<p style="margin:0;font-size:13.5px;color:#6f665d">'+b.ic+' '+b.src+'</p>'
+      + '</div>';
+  }).join('');
 
   render(0);
 })();
